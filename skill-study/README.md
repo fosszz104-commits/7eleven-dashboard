@@ -12,7 +12,8 @@ skill-study/
 │   ├── 01-what-is-a-skill.md        ← สกิลคืออะไร ทำงานยังไง
 │   ├── 02-skill-catalog.md          ← สกิลทั้งหมดที่มีให้ใช้ + เหมาะกับงานไหน
 │   ├── 03-writing-a-skill.md        ← วิธีเขียนสกิลเอง
-│   └── 04-novel-writing-skills.md   ← สกิลเขียนนิยายบน GitHub (หารายได้)
+│   ├── 04-novel-writing-skills.md   ← สกิลเขียนนิยายบน GitHub (หารายได้)
+│   └── 05-vertical-short-drama-skills.md ← สกิลเขียนบทละครสั้นแนวตั้ง
 ├── example-skills/
 │   └── sales-summary/SKILL.md       ← ตัวอย่างสกิลที่เขียนเอง (สรุปยอดขาย)
 └── exercises/
