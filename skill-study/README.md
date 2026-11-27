@@ -19,6 +19,7 @@ skill-study/
 ├── prompts/
 │   ├── serial-novel-from-my-manuscript.md ← prompt แปลงต้นฉบับของฉันเป็นนิยายรายตอน
 │   └── thai-vertical-drama-writer.md ← prompt เขียนบทละครสั้นแนวตั้ง
+├── ../novel-rewrite/ ← โปรเจครีไรท์นิยาย 800 ตอน (ใช้กับ Obsidian)
 └── exercises/
     └── README.md                    ← แบบฝึกหัด 6 ข้อ เรียงจากง่ายไปยาก
 ```
