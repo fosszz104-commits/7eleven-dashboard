@@ -17,7 +17,8 @@ skill-study/
 ├── example-skills/
 │   └── sales-summary/SKILL.md       ← ตัวอย่างสกิลที่เขียนเอง (สรุปยอดขาย)
 ├── prompts/
-│   └── thai-vertical-drama-writer.md ← prompt เปิดแชทใหม่ เขียนบทละครสั้นแนวตั้ง
+│   ├── serial-novel-from-my-manuscript.md ← prompt แปลงต้นฉบับของฉันเป็นนิยายรายตอน
+│   └── thai-vertical-drama-writer.md ← prompt เขียนบทละครสั้นแนวตั้ง
 └── exercises/
     └── README.md                    ← แบบฝึกหัด 6 ข้อ เรียงจากง่ายไปยาก
 ```
