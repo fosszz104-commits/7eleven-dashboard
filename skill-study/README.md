@@ -16,6 +16,8 @@ skill-study/
 │   └── 05-vertical-short-drama-skills.md ← สกิลเขียนบทละครสั้นแนวตั้ง
 ├── example-skills/
 │   └── sales-summary/SKILL.md       ← ตัวอย่างสกิลที่เขียนเอง (สรุปยอดขาย)
+├── prompts/
+│   └── thai-vertical-drama-writer.md ← prompt เปิดแชทใหม่ เขียนบทละครสั้นแนวตั้ง
 └── exercises/
     └── README.md                    ← แบบฝึกหัด 6 ข้อ เรียงจากง่ายไปยาก
 ```
